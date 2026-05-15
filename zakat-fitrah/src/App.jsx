@@ -1,22 +1,23 @@
 import { Routes, Route } from 'react-router-dom';
 
-import Login from './pages/Login';
+import Home from './pages/Home';
 import Dashboard from './pages/Dashboard';
-import AddMuzakki from './pages/AddMuzakki';
-// import Reports from './pages/Reports';
+import Payment from './pages/Payment';
+import Invoice from './pages/Invoice';
 
 function App() {
+
   return (
+
     <Routes>
-      <Route path="/" element={<Login />} />
-
+      <Route path="/" element={<Home />} />
       <Route path="/dashboard" element={<Dashboard />} />
-
-      <Route path="/add" element={<AddMuzakki />} />
-
-      {/* <Route path="/reports" element={<Reports />} /> */}
+      <Route path="/payment" element={<Payment />} />
+      <Route path="/invoice" element={<Invoice />} />
     </Routes>
+
   );
+
 }
 
 export default App;
